@@ -5,6 +5,7 @@ public class WMS {
         wh.addItem("Keyboard", 50, 250000);
         wh.addItem("Mouse", 40, 175000);
 
+
         wh.displayInventory();
         wh.shipItem("Keyboard", 10);
         wh.receiveItem("Laptop", 5);
