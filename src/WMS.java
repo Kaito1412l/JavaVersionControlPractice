@@ -96,6 +96,6 @@ class Item {
     }
 
     public void displayInfo() {
-        System.out.println(name + " - Qty: " + quantity + " | Price: Rp " + price);
+        System.out.println(name + " - Qty : " + quantity + " | Price: Rp " + price);
     }
 }
